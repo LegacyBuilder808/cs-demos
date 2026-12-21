@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marlowe Barber Co. — design concept</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Design concept: a scroll-driven 3D barbershop site for a fictional business.">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#">MARLOWE<span>BARBER CO.</span></a>
+  <a class="btn" href="#book" data-jump="1">Book a chair</a>
+</header>
+
+<div class="words" aria-hidden="true">
+  <span>FRESH.</span><span>FADE.</span><span>TALK.</span><span>MENU.</span><span>BOOK.</span>
+</div>
+
+<div class="razor-wrap" id="razorWrap" aria-hidden="true">
+  <div class="razor" id="razorIn">
+    <div class="lay blade" id="blade"></div>
+    <div class="lay handle"></div>
+  </div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<main class="copy-layer">
+  <section class="copy c0">
+    <p class="eyebrow">Concept · Marlowe Barber Co.</p>
+    <h1>Look like you've got it&nbsp;handled.</h1>
+    <p class="sub">Cuts, fades and hot-towel shaves in a chair that's actually yours. Walk-ins welcome. Appointments better.</p>
+  </section>
+
+  <section class="copy c1">
+    <p class="eyebrow">01 — The fade</p>
+    <h2>Clean lines. Zero&nbsp;guesswork.</h2>
+    <p class="sub">Skin, low, mid or taper. We map it before the clippers touch you, and you check the mirror before you leave.</p>
+    <p class="stat"><b>40</b> min <i></i> from <b>$40</b></p>
+  </section>
+
+  <section class="copy c2">
+    <p class="eyebrow">02 — The conversation</p>
+    <h2>Every good cut starts with a&nbsp;talk.</h2>
+    <p class="sub">Tell us what your week looks like. We cut for the job interview, the wedding, and the Tuesday nobody&nbsp;sees.</p>
+  </section>
+
+  <section class="copy c3">
+    <p class="eyebrow">03 — The menu</p>
+    <h2>Pick your&nbsp;service.</h2>
+    <ul class="menu">
+      <li><span>Classic cut</span><em>$35</em></li>
+      <li><span>Skin fade</span><em>$40</em></li>
+      <li><span>Hot-towel shave</span><em>$45</em></li>
+      <li><span>Beard sculpt</span><em>$25</em></li>
+      <li><span>Cut + beard</span><em>$60</em></li>
+      <li><span>Kids under 12</span><em>$25</em></li>
+    </ul>
+  </section>
+
+  <section class="copy c4" id="book">
+    <p class="eyebrow">04 — Your chair</p>
+    <h2>Your chair's&nbsp;open.</h2>
+    <p class="sub">Tue to Sat, 9 to 7. Walk-ins until 5.</p>
+    <a class="btn solid" href="#book">Book your chair</a>
+    <p class="fine">Design concept for a fictional business. Name, prices and hours are placeholders.</p>
+  </section>
+</main>
+
+<aside class="rail" aria-hidden="true">
+  <b id="count">01</b><span>/ 05</span>
+  <div class="dots"><i></i><i></i><i></i><i></i><i></i></div>
+</aside>
+<div class="hint" id="hint">Scroll</div>
+<div class="bar"><i id="bar"></i></div>
+<div class="ring" id="ring"></div>
+<div class="fail" id="fail">This concept needs WebGL. Try Chrome, Safari or Edge on a recent device.</div>
+
+<div class="scroller"></div>
+
+<aside class="cs-bar"><span>Design concept for a fictional business.</span><a href="https://www.creatorsyndicatehq.com/services/web/"><em>Built by </em>The Creator Syndicate<em>. See website packages</em><u> · See packages</u> <b aria-hidden="true">&rarr;</b></a></aside>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
