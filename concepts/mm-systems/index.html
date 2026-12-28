@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><title>MM Systems | Concept website</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}*{margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+:root{--concrete:#e8e7e3;--ink:#0d1a2d;--blue:#1d46e8;--deep:#0a1424;--line:#c3c4c0;--head:"Space Grotesk",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif}
+body{background:var(--concrete);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}ul{list-style:none}button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.04;letter-spacing:-.025em;text-wrap:balance}p{text-wrap:pretty}
+h2{font-size:clamp(32px,4.4vw,58px);font-weight:700}h3{font-size:23px;font-weight:600}
+.w{width:min(1220px,100% - 48px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.ribbon{background:#fff;color:#3d4148;font-size:13px;line-height:1.45;text-align:center;padding:8px 16px;border-bottom:1px solid #0002}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:13px 26px;font-weight:600;text-decoration:none;background:var(--blue);color:#fff;border:2px solid var(--blue);cursor:pointer}.btn:hover{filter:brightness(1.1)}
+.btn.line{background:none;color:var(--ink);border-color:var(--ink)}
+
+nav{display:flex;align-items:center;gap:34px;padding:22px 0;font-size:15.5px;font-weight:500}nav a{text-decoration:none;white-space:nowrap}
+.brand{margin-right:auto;font:700 25px/1 var(--head);letter-spacing:-.03em;display:flex;align-items:center;gap:11px}.brand i{width:9px;height:30px;border-left:3px solid var(--blue);border-right:3px solid var(--blue)}
+.nav-tel{border:2px solid var(--ink);padding:9px 16px;font-weight:600}
+
+.hero .g{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px;padding:44px 0 84px}
+.hero h1{font-size:clamp(44px,5.9vw,78px);font-weight:700}.hero h1 span{display:block}.hero h1 span+span{color:var(--blue)}
+.hero p{max-width:480px;margin-top:26px;font-size:19px}.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero figure img{width:100%;mix-blend-mode:multiply}.hero figcaption{font-size:14px;color:#545d6b;text-align:center;margin-top:6px}
+
+.facts{background:var(--blue);color:#fff}.facts dl{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:24px;padding:28px 0}.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end}.facts dt{font-size:14.5px;color:#dbe2ff}.facts dd{font:700 28px/1.15 var(--head)}
+
+.pick{background:var(--deep);color:#fff;padding:104px 0}.pick .top{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:38px}.pick .top p{max-width:390px;color:#b9c4d8}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.tabs button{background:none;color:#c7d0e2;border:1px solid #ffffff3d;padding:11px 18px;font:600 16px var(--head);cursor:pointer}.tabs button[aria-pressed=true]{background:#fff;color:var(--deep);border-color:#fff}
+.stage img{width:100%;height:auto;aspect-ratio:995/220;object-fit:cover}
+.under{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding-top:28px;align-items:start}.under ul{display:flex;flex-wrap:wrap;gap:10px 26px;color:#b9c4d8;font-size:15.5px}.under li{padding-left:15px;border-left:3px solid var(--blue)}.under .btn{justify-self:end;background:#fff;color:var(--deep);border-color:#fff}
+
+.lines{padding:108px 0 40px}.lines>.w>h2{max-width:760px;margin-bottom:56px}
+.row{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:64px;padding:46px 0;border-top:1px solid var(--line)}
+.row .pic{background:#fff;height:340px;display:grid;place-items:center;padding:26px}.row .pic img{max-height:288px;max-width:100%;width:auto;height:auto}
+.row:nth-of-type(even) .pic{order:2}.row p{margin-top:12px;max-width:480px}
+
+.proof{background:#fff;padding:104px 0}.proof .g{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px;align-items:center}.proof p{margin-top:18px}.proof figure img{width:100%}.proof figcaption{font-size:14px;color:#545d6b;margin-top:10px}
+.more{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center;margin-top:64px;padding-top:40px;border-top:1px solid var(--line)}.more img{width:100%}.more p{max-width:640px;margin-top:10px}
+
+.crew{padding:100px 0 0}.crew .g{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-bottom:44px;align-items:end}.crew>img{width:100%;max-height:360px;object-fit:cover}
+
+.talk{padding:104px 0}.talk .g{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}.talk address{font-style:normal;margin-top:28px}.talk address a.big{display:block;font:700 clamp(28px,3.2vw,42px)/1.3 var(--head);color:var(--blue);text-decoration:none}
+.f{display:grid;gap:14px;background:#fff;padding:32px}.f label{display:grid;gap:5px;font-size:14.5px;font-weight:600}
+.f input,.f select,.f textarea{width:100%;min-height:50px;padding:11px 13px;border:1px solid var(--line);background:#fff;font-weight:400;font-size:16px;border-radius:0}.f textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.f small{font-size:13.5px;color:#545d6b}.f output:not(:empty){display:block;padding:12px 14px;background:#e6f3ea;color:#123d20;font-weight:600;font-size:14.5px}
+.legal{background:var(--deep);color:#c3cde0;font-size:13px;line-height:1.6;padding:24px 0}
+
+@media(max-width:900px){nav a:not(.brand):not(.nav-tel){display:none}nav{gap:14px}
+.hero .g,.under,.row,.proof .g,.more,.crew .g,.talk .g{grid-template-columns:1fr;gap:28px}
+.hero .g{padding:22px 0 56px}.facts dl{grid-template-columns:1fr 1fr}.facts dd{font-size:21px}
+.pick{padding:72px 0}.pick .top{display:block}.pick .top p{margin-top:14px}.stage img{aspect-ratio:4/3}.under .btn{justify-self:stretch}
+.tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.tabs button{white-space:nowrap}
+.lines{padding:72px 0 24px}.row .pic{height:250px}.row .pic img{max-height:198px}.row:nth-of-type(even) .pic{order:0}
+.proof,.talk{padding:72px 0}.crew{padding-top:72px}.crew>img{max-height:none}.f{padding:22px}}
+@media(max-width:520px){.two{grid-template-columns:1fr}.nav-tel{font-size:13.5px;padding:8px 10px}.brand{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body>
+<div class="ribbon">Concept website made by The Creator Syndicate for MM Systems. This is not the company's official site.</div>
+
+<header><div class="w"><nav><a class="brand" href="#top"><i aria-hidden="true"></i>MM Systems</a><a href="#buildings">Buildings</a><a href="#products">Products</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a class="nav-tel" href="tel:+18002413460">1-800-241-3460</a></nav></div></header>
+
+<main id="top">
+<section class="hero"><div class="w g"><div><h1><span>Buildings move.</span><span>We make room for it.</span></h1><p>Expansion joints, fire barriers, gratings and architectural metalwork for architects, engineers and contractors. Engineered in Pendergrass, Georgia since 1960.</p><div class="acts"><a class="btn" href="#contact">Get help choosing a joint</a><a class="btn line" href="#buildings">Start with your building</a></div></div>
+<figure><img src="img/hero.jpg" alt="Cutaway of an MM Systems architectural expansion joint"><figcaption>Architectural expansion joint, cut away</figcaption></figure></div></section>
+
+<section class="facts"><dl class="w"><div><dt>In the business since</dt><dd>1960</dd></div><div><dt>Fire barrier endurance ratings</dt><dd>2, 3 and 4 hour</dd></div><div><dt>Product lines</dt><dd>Five</dd></div><div><dt>Home base</dt><dd>Pendergrass, GA</dd></div></dl></section>
+
+<section class="pick" id="buildings"><div class="w"><div class="top"><h2>What are you designing?</h2><p>Hundreds of sizes and styles. Start with the building and we narrow them down with you.</p></div>
+<div class="tabs" role="group" aria-label="Building type">
+<button type="button" data-k="hospitality" data-n="hospitality" aria-pressed="true">Hospitality</button><button type="button" data-k="healthcare" data-n="healthcare" aria-pressed="false">Healthcare</button><button type="button" data-k="airports" data-n="airport" aria-pressed="false">Airports</button><button type="button" data-k="education" data-n="education" aria-pressed="false">Education</button><button type="button" data-k="retail" data-n="retail" aria-pressed="false">Retail</button><button type="button" data-k="commercial" data-n="commercial" aria-pressed="false">Commercial</button><button type="button" data-k="convention" data-n="convention center" aria-pressed="false">Convention centers</button></div>
+<div class="stage"><img id="shot" src="img/hospitality.jpg" alt="A hospitality building"></div>
+<div class="under"><ul><li>Interior floor</li><li>Wall and ceiling</li><li>Exterior wall and roof</li><li>Fire barriers</li><li>Parking and waterproofing</li></ul><a class="btn" id="ask" href="#contact">Ask about a hospitality project</a></div></div></section>
+
+<section class="lines" id="products"><div class="w"><h2>Five product lines, one engineered solution.</h2>
+<article class="row"><div class="pic"><img src="img/arch.png" alt="Architectural expansion joint set in a brick wall"></div><div><h3>Architectural expansion joints</h3><p>Floor, wall, ceiling and roof joint covers, with ADA compliant, fire rated, no bump and heavy load designs for thermal, seismic and wind sway movement.</p></div></article>
+<article class="row"><div class="pic"><img src="img/parking.png" alt="Seismic slide plate system for a parking deck"></div><div><h3>Parking and stadium joints</h3><p>Joint sealing systems for parking structures, stadiums and other open air decks, including waterproof, fire rated and seismic options.</p></div></article>
+<article class="row"><div class="pic"><img src="img/fire.png" alt="PyroFlex floor fire barrier"></div><div><h3>Fire barriers</h3><p>Tested systems with 2, 3 and 4 hour ratings, seismic barriers for movement in several directions, and factory approved transitions that keep the rating continuous.</p></div></article>
+<article class="row"><div class="pic"><img src="img/grate.png" alt="Linear trench grating at a building entrance"></div><div><h3>Trench grating and access covers</h3><p>ADA compliant grating and trench covers for plazas, pool decks, green spaces and fountain surrounds.</p></div></article>
+<article class="row"><div class="pic"><img src="img/metal.png" alt="Architectural column covers on a glass building"></div><div><h3>Architectural metalwork</h3><p>Column covers, beam wraps, light coves, sunscreens and your own designs, fabricated to exacting tolerances.</p></div></article>
+</div></section>
+
+<section class="proof" id="projects"><div class="w"><div class="g"><div><h2>Then an 8.4 earthquake tested it.</h2><p>MM designed custom seismic joints for Hospital Maipú and Hospital La Florida near Santiago, Chile. An 8.4 magnitude earthquake was their first real world test.</p><p>The joints performed as designed, taking severe movement in several directions without failure or disruption to hospital operations.</p></div>
+<figure><img src="img/chile.jpg" alt="Hospital La Florida near Santiago, Chile"><figcaption>Hospital La Florida. Concrete filled seismic moat joints, disguised as ordinary sidewalks.</figcaption></figure></div>
+<div class="more"><img src="img/nashville.jpg" alt="Music City Center, Nashville"><div><h3>Music City Center, Nashville</h3><p>A rolling, 14 acre planted roof curved like a guitar had to stay watertight. MM was selected to supply its complex expansion joint designs.</p></div></div></div></section>
+
+<section class="crew"><div class="w"><div class="g"><h2>Installed by people we trained.</h2><p>Contractors come to Georgia to certify on MM systems, from waterproof exterior joints for parking decks and stadiums to finished interior systems for airports and schools.</p></div></div><img src="img/crew.jpg" alt="Contractors at an MM Systems certification class"></section>
+
+<section class="talk" id="contact"><div class="w g"><div><h2>Send us the joint you're stuck on.</h2><address><a class="big" href="tel:+18002413460">1-800-241-3460</a>International: <a href="tel:+17068247500">1-706-824-7500</a><br><a href="mailto:info@mmsystemscorp.com">info@mmsystemscorp.com</a><br><br>50 MM Way<br>Pendergrass, GA 30567</address></div>
+<form class="f"><div class="two"><label>Name<input autocomplete="off" required></label><label>Company<input autocomplete="off"></label></div><div class="two"><label>Email<input type="email" autocomplete="off" required></label><label>Phone<input type="tel" autocomplete="off"></label></div><div class="two"><label>You are<select><option>Architect</option><option>Specifier</option><option>General contractor</option><option>Sub-contractor</option><option>Other</option></select></label><label>Building type<select id="type"><option value="hospitality">Hospitality</option><option value="healthcare">Healthcare</option><option value="airports">Airports</option><option value="education">Education</option><option value="retail">Retail</option><option value="commercial">Commercial</option><option value="convention">Convention center</option><option value="parking">Parking or stadium</option></select></label></div><label>Joint width, location and movement, if you know them<textarea></textarea></label><button class="btn">Send to MM Systems</button><small>Demo form. Nothing typed here is sent or saved.</small><output aria-live="polite"></output></form></div></section>
+</main>
+
+<div class="legal"><div class="w">Design concept only, prepared by <a href="https://www.creatorsyndicatehq.com/">The Creator Syndicate</a> from public information on mmsystemscorp.com. We are not affiliated with MM Systems. The name and photos belong to their owners, and final wording and photos are confirmed with you before anything goes live. Don't want this here? Tell us and we'll take it down.</div></div>
+<script>
+const tabs=document.querySelectorAll('.tabs button'),shot=document.getElementById('shot'),ask=document.getElementById('ask'),type=document.getElementById('type');
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));const n=b.dataset.n,a=/^[aeiou]/.test(n)?'an':'a';shot.src='img/'+b.dataset.k+'.jpg';shot.alt=a.toUpperCase()+a.slice(1)+' '+n+' building';ask.textContent='Ask about '+a+' '+n+' project';type.value=b.dataset.k}));
+document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();e.target.reset();e.target.querySelector('output').textContent='That is how it would work. This is a concept, so nothing was sent. On the live site this goes straight to your team.'});
+</script>
+</body></html>
