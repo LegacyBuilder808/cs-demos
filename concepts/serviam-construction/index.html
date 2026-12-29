@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Serviam Construction | Concept homepage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#17163b;--navy2:#24224f;--red:#b4232f;--paper:#f4f1ec;--ink:#1d1d28;--mute:#5d5c6b;--line:#ddd8ce}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.cond{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.02;letter-spacing:.005em}
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}
+.note{background:var(--navy);color:#cfcde6;font-size:13px;text-align:center;padding:7px 16px;line-height:1.4}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
+header img{height:62px;width:auto}
+nav{display:flex;gap:30px;font-weight:600;font-size:16px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:3px;line-height:1.2}
+.btn:hover{background:#961b26}
+.btn.ghost{background:transparent;border:2px solid #fff;padding:13px 26px}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+header .btn{padding:11px 20px;font-size:16px}
+.hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;animation:drift 18s ease-out both}
+@keyframes drift{from{transform:scale(1.09)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,13,40,.92) 0%,rgba(14,13,40,.66) 46%,rgba(14,13,40,.08) 78%),linear-gradient(0deg,rgba(14,13,40,.55),transparent 45%)}
+.hero .wrap{position:relative;z-index:1;padding:90px 0 74px}
+.hero h1{font-size:clamp(70px,11vw,150px);font-weight:800;text-transform:uppercase;line-height:.88}
+.hero .latin{font-family:"Barlow Condensed";font-size:clamp(22px,2.6vw,32px);font-weight:600;margin-top:16px;color:#ff9aa2}
+.hero p{max-width:540px;margin:14px 0 30px;font-size:19px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.cap{position:absolute;right:18px;bottom:12px;z-index:1;font-size:12px;opacity:.85}
+.stats{background:var(--navy);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div{padding:30px 22px;border-left:1px solid rgba(255,255,255,.16)}
+.stats div:first-child{border-left:0;padding-left:0}
+.stats b{display:block;font-family:"Barlow Condensed";font-size:52px;font-weight:800;line-height:1}
+.stats span{font-size:15px;color:#cfcde6}
+section{padding:96px 0}
+.kick{font-weight:600;color:var(--red);font-size:16px;margin-bottom:10px}
+h2{font-size:clamp(40px,5vw,66px);font-weight:700;text-transform:uppercase;margin-bottom:18px}
+.lead{max-width:640px;color:var(--mute);font-size:19px}
+.paper{background:var(--paper)}
+.founder{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+.founder p{margin-bottom:16px}
+.record{border-top:4px solid var(--navy);background:#fff;padding:8px 30px 16px}
+.record li{list-style:none;padding:17px 0;border-bottom:1px solid var(--line)}
+.record li:last-child{border-bottom:0}
+.record b{display:block;font-family:"Barlow Condensed";font-size:27px;text-transform:uppercase;line-height:1.1}
+.record span{color:var(--mute);font-size:16px}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.svc img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.svc h3{font-size:30px;text-transform:uppercase;margin:18px 0 8px}
+.svc p{font-size:16px;color:var(--mute);line-height:1.55}
+.trades{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);font-weight:600}
+.work{background:var(--navy);color:#fff}
+.work .lead{color:#cfcde6}
+.work .kick{color:#ff9aa2}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:44px}
+.tile{position:relative;grid-column:span 3;height:380px;overflow:hidden;border-radius:3px;background:var(--navy2)}
+.tile.third{grid-column:span 2;height:320px}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.tile:hover img{transform:scale(1.05)}
+.tile:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(10,9,32,.92))}
+.tile div{position:absolute;left:22px;right:22px;bottom:18px;z-index:1}
+.tile h3{font-size:30px;text-transform:uppercase}
+.tile p{font-size:15px;color:#dddbf0;line-height:1.4}
+.job{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;margin-top:56px;padding-top:44px;border-top:1px solid rgba(255,255,255,.18)}
+.job h3{font-size:40px;text-transform:uppercase;margin:6px 0 14px}
+.job p{color:#dddbf0}
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.certs figure{border:1px solid var(--line);border-radius:3px;height:170px;display:flex;align-items:center;justify-content:center;padding:22px;background:#fff}
+.certs img{max-height:120px;width:auto;object-fit:contain}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.proof div{background:var(--paper);padding:26px 30px}
+.proof b{display:block;font-family:"Barlow Condensed";font-size:28px;text-transform:uppercase}
+.end{background:var(--red);color:#fff;padding:80px 0}
+.end .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.end .btn{background:#fff;color:var(--red)}
+.end .btn.ghost{background:transparent;color:#fff}
+.end .btn.ghost:hover{background:#fff;color:var(--red)}
+.end p{margin:0 0 28px;font-size:19px}
+.end address{font-style:normal;border-left:2px solid rgba(255,255,255,.5);padding-left:28px;font-size:17px}
+.end address b{display:block;margin-top:14px}
+.end address b:first-child{margin-top:0}
+footer{background:var(--navy);color:#b9b7d6;font-size:14px;padding:26px 0;text-align:center}
+@media (max-width:960px){
+ nav{display:none}
+ .founder,.job,.end .wrap{grid-template-columns:1fr;gap:36px}
+ .services,.certs{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+ body{font-size:17px}
+ header .wrap{height:72px}
+ header img{height:50px}
+ header .btn{padding:10px 14px;font-size:15px}
+ section{padding:64px 0}
+ .hero{min-height:620px}
+ .hero>img{object-position:68% 50%}
+ .hero:after{background:linear-gradient(0deg,rgba(14,13,40,.94) 0%,rgba(14,13,40,.72) 55%,rgba(14,13,40,.15) 100%)}
+ .hero .wrap{padding:60px 0 56px}
+ .hero .btn{width:100%;text-align:center}
+ .cap{left:20px;right:auto;bottom:14px}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+ .stats div{padding:20px 14px;border-left:0;border-top:1px solid rgba(255,255,255,.16)}
+ .stats div:first-child{padding-left:14px}
+ .stats b{font-size:42px}
+ .services{grid-template-columns:1fr 1fr;gap:14px}
+ .svc h3{font-size:24px}
+ .svc p{font-size:15px}
+ .grid{grid-template-columns:1fr}
+ .tile,.tile.third{grid-column:span 1;height:260px}
+ .proof{grid-template-columns:1fr}
+ .certs{gap:12px}
+ .certs figure{height:130px;padding:14px}
+ .certs img{max-height:96px}
+ .end address{border-left:0;padding-left:0}
+}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}}
+</style>
+</head>
+<body>
+<div class="note">Design concept by The Creator Syndicate. This is not Serviam Construction's official website.</div>
+<header>
+ <div class="wrap">
+  <a href="#top"><img src="img/logo.jpg" alt="Serviam Construction, LLC"></a>
+  <nav><a href="#story">Our story</a><a href="#services">Services</a><a href="#work">Projects</a><a href="#certs">Certifications</a></nav>
+  <a class="btn" href="#contact">Get in touch</a>
+ </div>
+</header>
+
+<div class="hero" id="top">
+ <img src="img/hero.jpg" alt="Canandaigua VA Medical Center Fire Department after renovation">
+ <div class="wrap">
+  <h1>I will<br>serve.</h1>
+  <div class="latin">In Latin: Serviam.</div>
+  <p>A service-disabled veteran and woman owned general contractor building in Central Pennsylvania and Upstate New York.</p>
+  <div class="actions">
+   <a class="btn" href="#contact">Talk about your project</a>
+   <a class="btn ghost" href="https://serviamconstruction.com/s/Serviam_Capability_Statement_2026pdf.pdf">Capability statement</a>
+  </div>
+ </div>
+ <div class="cap">Canandaigua VA Medical Center Fire Department</div>
+</div>
+
+<div class="stats">
+ <div class="wrap">
+  <div><b>387+</b><span>projects</span></div>
+  <div><b>2012</b><span>founded in Altoona, PA</span></div>
+  <div><b>2</b><span>locations, PA and NY</span></div>
+  <div><b>SDVOSB</b><span>service-disabled veteran owned</span></div>
+ </div>
+</div>
+
+<section id="story">
+ <div class="wrap founder">
+  <div>
+   <div class="kick">Our story</div>
+   <h2>Built on military leadership</h2>
+   <p>Jayme Orr Rhodes founded Serviam Construction after serving as an Engineer Officer in the United States Army and working in the construction industry.</p>
+   <p>She still lives by the code of her alma mater, West Point, "Duty, Honor, Country," and makes sure it shows in the way the company works.</p>
+   <p>From the start of every project, the team goes beyond building and brings your vision to life with craftsmanship, quality and commitment.</p>
+  </div>
+  <ul class="record">
+   <li><b>West Point graduate</b><span>Jayme Orr Rhodes, Owner</span></li>
+   <li><b>U.S. Army Engineer Officer</b><span>15 month deployment to Afghanistan, 2007 to 2008</span></li>
+   <li><b>Bronze Star</b><span>Awarded for her service in Operation Enduring Freedom</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="paper" id="services">
+ <div class="wrap">
+  <div class="kick">Services</div>
+  <h2>One team, start to finish</h2>
+  <p class="lead">New construction, design/build, renovation and maintenance, with safety and quality assurance plans on every job.</p>
+  <div class="services">
+   <div class="svc"><img src="img/new.jpg" alt="Steel entrance structure going up" loading="lazy"><h3>New construction</h3><p>Design, excavating and construction for every stage of your project.</p></div>
+   <div class="svc"><img src="img/carpentry.jpg" alt="Finished reception desk and ceiling" loading="lazy"><h3>Carpentry</h3><p>Our own skilled carpenters, for the work your space calls for.</p></div>
+   <div class="svc"><img src="img/fourth.jpg" alt="Interior renovation in progress" loading="lazy"><h3>Project management</h3><p>Planning, coordination and control from beginning to completion.</p></div>
+   <div class="svc"><img src="img/renovation.jpg" alt="Crew hanging wall panels" loading="lazy"><h3>Renovations</h3><p>Existing spaces upgraded with expert planning and coordination.</p></div>
+  </div>
+  <div class="trades">Self-performed carpentry, drywall, masonry, concrete and excavating.</div>
+ </div>
+</section>
+
+<section class="work" id="work">
+ <div class="wrap">
+  <div class="kick">Projects</div>
+  <h2>Trusted where veterans are cared for</h2>
+  <p class="lead">Work at VA medical centers across Pennsylvania and New York, plus projects for Penn State and the Buffalo Bills.</p>
+  <div class="grid">
+   <div class="tile"><img src="img/altoona.jpg" alt="James E. Van Zandt VA Medical Center" loading="lazy"><div><h3>Altoona, PA</h3><p>James E. Van Zandt VA Medical Center, 4th floor renovation</p></div></div>
+   <div class="tile"><img src="img/new.jpg" alt="Bath VA entrance renovation" loading="lazy"><div><h3>Bath, NY</h3><p>Bath VA Medical Center, Building 76 entrance renovation</p></div></div>
+   <div class="tile third"><img src="img/canandaigua.jpg" alt="Canandaigua VA Fire Department" loading="lazy"><div><h3>Canandaigua, NY</h3><p>VA Medical Center Fire Department renovation</p></div></div>
+   <div class="tile third"><img src="img/pittsburgh.jpg" alt="VA Medical Center, University Drive, Pittsburgh" loading="lazy"><div><h3>Pittsburgh, PA</h3><p>VA Medical Center, University Drive</p></div></div>
+   <div class="tile third"><img src="img/bills.jpg" alt="Handrail installation at the Buffalo Bills stadium" loading="lazy"><div><h3>Buffalo Bills Stadium</h3><p>Handrail installation throughout the stadium, 2024</p></div></div>
+  </div>
+  <div class="job">
+   <div>
+    <div class="kick">Design-build, VA Medical Center, Lebanon, PA</div>
+    <h3>Medical vacuum system replacement</h3>
+   </div>
+   <div>
+    <p>Replacement and modernization of critical medical vacuum infrastructure in Building 1: architectural and engineering services, removal of the old system, a new pump skid with piping, controls and electrical, alarm integration and NFPA 99 testing. Work was sequenced with VA shops and medical gas specialists to protect patient care.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="certs">
+ <div class="wrap">
+  <div class="kick">Certifications and safety</div>
+  <h2>What a contracting officer looks for</h2>
+  <div class="certs">
+   <figure><img src="img/c-sdvosb.jpg" alt="Service-Disabled Veteran-Owned Small Business"></figure>
+   <figure><img src="img/c-wbenc.jpg" alt="Certified Women's Business Enterprise, WBENC"></figure>
+   <figure><img src="img/c-ny.jpg" alt="New York certified Service-Disabled Veteran-Owned Business"></figure>
+   <figure><img src="img/c-leed.jpg" alt="LEED Green Associate"></figure>
+  </div>
+  <div class="proof">
+   <div><b>Keystone Contractors Association safety award</b>Winner in 2025, 2024, 2022 and 2020.</div>
+   <div><b>Bonding through Travelers</b>A high value bonding capacity for the work you need covered.</div>
+  </div>
+ </div>
+</section>
+
+<div class="end" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Tell us what you need built</h2>
+   <p>Reach out for a complimentary consultation.</p>
+   <div class="actions">
+    <a class="btn" href="tel:+18142834695">Call 814-283-4695</a>
+    <a class="btn ghost" href="mailto:Jayme.Rhodes@serviamconstruction.com">Send an email</a>
+   </div>
+  </div>
+  <address>
+   <b>Pennsylvania</b>2304 Broad Ave., Altoona, PA 16601
+   <b>New York</b>1248 Commercial Dr., AO1, Farmington, NY 14425
+   <b>Mail</b>PO Box 1223, Altoona, PA 16603-1223
+  </address>
+ </div>
+</div>
+<footer><div class="wrap">Concept homepage by The Creator Syndicate, December 2026. Photos, logo and facts are from serviamconstruction.com.</div></footer>
+</body>
+</html>
