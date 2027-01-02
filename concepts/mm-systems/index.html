@@ -98,4 +98,4 @@ const tabs=document.querySelectorAll('.tabs button'),shot=document.getElementByI
 tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.setAttribute('aria-pressed',x===b));const n=b.dataset.n,a=/^[aeiou]/.test(n)?'an':'a';shot.src='img/'+b.dataset.k+'.jpg';shot.alt=a.toUpperCase()+a.slice(1)+' '+n+' building';ask.textContent='Ask about '+a+' '+n+' project';type.value=b.dataset.k}));
 document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();e.target.reset();e.target.querySelector('output').textContent='That is how it would work. This is a concept, so nothing was sent. On the live site this goes straight to your team.'});
 </script>
-</body></html>
+<script src="https://cs-visits.thecreatorsyndicate.workers.dev/v.js" defer></script></body></html>
